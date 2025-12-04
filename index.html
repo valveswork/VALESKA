@@ -1,14 +1,43 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    <!-- End Google Analytics -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site - HTML</title>
+    <title>História da Música: Do Vinil ao Streaming</title>
+    <meta name="description"
+        content="Descubra a evolução da música, do vinil ao Spotify. Uma jornada pela história dos formatos musicais e como a tecnologia transformou nossa maneira de ouvir.">
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <header>
-        <img src="Imagens/logouniube.png" alt="" width="200px">
+        <img src="Imagens/logouniube.png" alt="Logo da Uniube" width="200px">
         <h1>História da Música - Do Vinil ao Spotify</h1>
         <nav>
             <ul>
@@ -27,14 +56,18 @@
     </header>
 
     <main>
-    <h2>Bem-vindo!</h2>
-    <p>Da magia do vinil à praticidade do streaming, a música sempre esteve presente em nossas vidas, acompanhando as transformações da tecnologia.</p>
-    <img src="Imagens/vinil-spotify.jpeg" alt="Evolução da música: do vinil ao streaming" width="400px">
-</main>
+        <h2>Bem-vindo!</h2>
+        <p>Da magia do vinil (visite nossa <a href="galeria.html">Galeria</a>) à praticidade do streaming (veja o <a
+                href="top10.html">Top 10</a>), a música sempre esteve presente em nossas vidas, acompanhando as
+            transformações da tecnologia.</p>
+        <img src="Imagens/vinil-spotify.jpeg" alt="Evolução da música: do vinil ao streaming" width="400px"
+            loading="lazy">
+    </main>
 
     <footer>
         <p>Desenvolvido por: Valeska Paulino Alves RA: 5162751</p>
     </footer>
-    
+
 </body>
+
 </html>

@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /tmp/
+Disallow: /*?sessionid=
+Allow: /css/
+Allow: /Imagens/
+
+Sitemap: https://valveswork.github.io/sitezeroum/sitemap.xml
